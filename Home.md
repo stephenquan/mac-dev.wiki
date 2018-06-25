@@ -1,5 +1,7 @@
 Welcome to the mac-dev wiki!
 
+```bash
+
 # VNC
 
 sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resources/kickstart \
@@ -10,3 +12,4 @@ sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resourc
         -restart -agent \
         -privs -all
 
+```
